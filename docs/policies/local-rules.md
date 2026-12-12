@@ -26,4 +26,4 @@ Allocate new work folders only with `node ../fleet/scripts/work-docs.mjs create 
 
 Unit 0 keeps 17 historical documents frozen by digest in its `inPlaceHistory`: the 8 notes at its root and its reviews `002` to `008`, `1` and `2`. Never edit, rename or move them, and add no other file at the unit root. New reviews start at round 9, in the current format. `plan.md`, which the owner approved restructuring into the current format on 2026-10-28, and any future `design.md` are ordinary canonical documents.
 
-A fresh clone of this repository, or a clone whose local witness predates the adoption, refuses every allocator command until an owner-approved witness restore exists, a later fleet unit. Until then, allocate in this machine's `maps` clone or one of its worktrees, whose shared witness recorded the adoption.
+A fresh clone of this repository, or a clone whose local witness predates the adoption, refuses every allocator command until an owner-approved witness restore exists, a later fleet unit. Until then, allocate on `main` in this machine's `maps` checkout, whose witness recorded the adoption.
