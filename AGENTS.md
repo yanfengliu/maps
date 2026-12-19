@@ -50,6 +50,8 @@ The designated coordinator reads `../fleet/docs/skills/coordinator.md` before pl
 
 ## Gates
 
-Use Node 24 as pinned in `.nvmrc`, `npm ci`, and the package scripts for build, types, tests and audit. Check changed map flows in a headless browser using actual controls and inspect native screenshots. Own and close every browser/server process; preserve unrelated processes and cached source data. Keep task output under ignored `artifacts/`.
+- `npm run build` / `npm run typecheck`: TypeScript and Vite production build (Node 24 per `.nvmrc`).
+- `npm test`: Node test suite (`node --test test/*.test.mjs`, including public asset checks and Apple-source exclusion in `test/public-assets.test.mjs`).
+- `npm run audit`: `npm audit --audit-level=high`.
 
-The previous Shibuya project is preserved at the recovery tag `archive/shibuya-2026-10-19`. Keep its goals and recovery tag archived. Publishing or deployment needs a user instruction.
+Own and close every browser/server process; preserve unrelated processes and cached source data. Keep task output under ignored `artifacts/`. The previous Shibuya project is preserved at recovery tag `archive/shibuya-2026-10-19`; keep its goals and tag archived.
